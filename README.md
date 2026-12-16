@@ -32,7 +32,7 @@ from sklearn import datasets
 ```
  
 ## 🧊🍷🍵 Load Iris Dataset 🍵🍷🧊
-The dataset we will use the iris dataset. Then we divide the attributes and labels on the many datasets.
+The dataset we will use the iris dataset. Then we divide the attributes and labels on many datasets.
 ```
 iris = datasets.load_iris()
 ```
